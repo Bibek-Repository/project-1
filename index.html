@@ -1,8 +1,73 @@
-<!doctype html>
-<html>
-  <head> </head>
-  <body>
-    hello world
-    <!-- This is Bibek -->
-  </body>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body style="margin:0">
+  <nav style="background-color:gray; display:flex; justify-content:space-between; padding:10px; align-items:center">
+    <div style="color:green; font-weight:bold">
+      <a href="#" style="font-size:40px">My Logo</a>
+    </div>
+    <ul style="display: flex; list-style:none; gap:20px; height:40px">
+      <li style="font-size:40px"><a href="#">Home</a></li>
+      <li style="font-size:40px"><a href="#">About</a></li>
+      <li style="font-size:40px"><a href="#">Contact</a></li>
+      <li style="font-size:40px"><a href="#">Sign In</a></li>
+    </ul>
+  </nav>
+  <div style="display:flex; justify-content:space-between; margin:20px">
+  <table border="1">
+    <thead>
+      <tr>
+        <td>SN</td>
+        <td>Game</td>
+        <td>Make year</td>
+        <td>Platform</td>
+      </tr>
+    </thead>
+    <tbody>
+        <tr>
+          <td>1</td>
+          <td>The Uncharted 4</td>
+          <td>2022</td>
+          <td rowspan="4">Windows</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>Fifa 26</td>
+          <td>2025</td> 
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>Red Dead Redemption</td>
+          <td>2021</td>         
+        </tr>
+
+        <tr>
+          <td>4</td>
+          <td>E football</td>
+          <td>2026</td>          
+        </tr>
+    </tbody>
+    <tfoot>
+        <tr>
+          <td colspan="4">powered by nvdia</td>
+        </tr>
+    </tfoot>
+  </table>
+  <form border="1">
+    <label for="username">Username</label>
+    <input id="username" type="text">
+    <br>
+    <label for="password">Password</label>
+    <input id="password" type="text">
+    <br>
+    <input type="submit" value="Log In">
+  </form>
+  </div>
+</body>
 </html>
