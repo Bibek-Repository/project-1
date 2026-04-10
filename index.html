@@ -1,73 +1,174 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Document</title>
+  <title>My website</title>
+  <link rel="shortcut Icon" href="Screenshot 2026-04-01 231650.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    h1 {
+      border: solid 2px;
+      width: 50%;
+      margin:30px auto;
+      padding:20px;
+      text-align:center;
+    }
+    .media {
+      display:flex;
+    }
+    div{
+      border:solid 2px;
+      position:absolute;
+    }
+    #img2{
+      
+    }
+    #img3{
+      position:absolute;
+      top:40px;
+      right:40px;
+      
+    }
+  </style>
 </head>
+
 <body style="margin:0">
-  <nav style="background-color:gray; display:flex; justify-content:space-between; padding:10px; align-items:center">
-    <div style="color:green; font-weight:bold">
-      <a href="#" style="font-size:40px">My Logo</a>
+  <header>
+    <nav>
+      <div style="color:green; font-weight:bold">
+        <a href="#" style="font-size:40px">My Logo</a>
+      </div>
+      <ul style="display: flex; list-style:none; gap:20px; height:40px">
+        <li style="font-size:40px"><a href="#media1">Home</a></li>
+        <li style="font-size:40px"><a href="#">About</a></li>
+        <li style="font-size:40px"><a href="#">Contact</a></li>
+        <li style="font-size:40px"><a href="#">Sign In</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <div style="display:flex; justify-content:space-between; margin:20px">
+      <table border="1">
+        <thead>
+          <tr>
+            <td>SN</td>
+            <td>Game</td>
+            <td>Make year</td>
+            <td>Platform</td>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td>The Uncharted 4</td>
+            <td>2022</td>
+            <td rowspan="4">Windows</td>
+          </tr>
+
+          <tr>
+            <td>2</td>
+            <td>Fifa 26</td>
+            <td>2025</td>
+          </tr>
+
+          <tr>
+            <td>3</td>
+            <td>Red Dead Redemption</td>
+            <td>2021</td>
+          </tr>
+
+          <tr>
+            <td>4</td>
+            <td>E football</td>
+            <td>2026</td>
+          </tr>
+        </tbody>
+        <tfoot>
+          <tr>
+            <td colspan="4">powered by nvdia</td>
+          </tr>
+        </tfoot>
+      </table>
+      <fieldset>
+        <legend>HTML form</legend>
+        <form border="1">
+          <label for="username">Username</label>
+          <input id="username" type="text">
+          <br>
+          <label for="password">Password</label>
+          <input id="password" type="password">
+          <br>
+          <label for="datepicker">choose date:</label>
+          <input type="date" id="datepicker">
+          <br>
+          <label for="selector1">select the user type:</label>
+          <select name="usertype" id="selector1">
+            <option value="admin">Admin</option>
+            <option value-"user">User</option>
+          </select>
+          <br>
+          <!-- remember name is same, this ensures that all are not selected -->
+          <label for>Male:</label>
+          <input type="radio" name="gender" id="male">
+          <label for>Female:</label>
+          <input type="radio" name="gender" id="female">
+          <label for>Other:</label>
+          <input type="radio" name="gender" id="other">
+          <br>
+          <label for="checkbox1">English:</label>
+          <input type="checkbox" id="checkbox1" name="checkbox1">
+          <label for="checkbox2">Nepali:</label>
+          <input type="checkbox" id="checkbox2" name="checkbox2">
+          <br>
+          <textarea name="" id="inputArea"></textarea>
+          <br>
+          <label for="file1">Insert file</label>
+          <input type="file" id="file1" name="file1">
+
+          <div style="display:flex; justify-content: space-between">
+            <input type="submit" value="Log In">
+            <button>refresh</button>
+          </div>
+
+
+        </form>
+      </fieldset>
     </div>
-    <ul style="display: flex; list-style:none; gap:20px; height:40px">
-      <li style="font-size:40px"><a href="#">Home</a></li>
-      <li style="font-size:40px"><a href="#">About</a></li>
-      <li style="font-size:40px"><a href="#">Contact</a></li>
-      <li style="font-size:40px"><a href="#">Sign In</a></li>
-    </ul>
-  </nav>
-  <div style="display:flex; justify-content:space-between; margin:20px">
-  <table border="1">
-    <thead>
-      <tr>
-        <td>SN</td>
-        <td>Game</td>
-        <td>Make year</td>
-        <td>Platform</td>
-      </tr>
-    </thead>
-    <tbody>
-        <tr>
-          <td>1</td>
-          <td>The Uncharted 4</td>
-          <td>2022</td>
-          <td rowspan="4">Windows</td>
-        </tr>
 
-        <tr>
-          <td>2</td>
-          <td>Fifa 26</td>
-          <td>2025</td> 
-        </tr>
+    <section id="media">
+      
+      <h1>some media contents</h1>
+      <img src="Screenshot 2026-04-01 231650.png" height="300px">
 
-        <tr>
-          <td>3</td>
-          <td>Red Dead Redemption</td>
-          <td>2021</td>         
-        </tr>
+      <audio src="The Vanns Silhouette KWD #226.mp3" controls></audio>
+      <iframe src="https://www.youtube.com/watch?v=SdeCnEe5P7g&list=RDSdeCnEe5P7g&start_radio=1"></iframe>
+      
+    </section>
+    <section id="media1" style="margin:20px" >
+      <h1>some media contents</h1>
+      <img src="Screenshot 2026-04-01 231650.png" height="300px">
 
-        <tr>
-          <td>4</td>
-          <td>E football</td>
-          <td>2026</td>          
-        </tr>
-    </tbody>
-    <tfoot>
-        <tr>
-          <td colspan="4">powered by nvdia</td>
-        </tr>
-    </tfoot>
-  </table>
-  <form border="1">
-    <label for="username">Username</label>
-    <input id="username" type="text">
-    <br>
-    <label for="password">Password</label>
-    <input id="password" type="text">
-    <br>
-    <input type="submit" value="Log In">
-  </form>
-  </div>
+      <audio src="The Vanns Silhouette KWD #226.mp3" controls></audio>
+      <video src="https://www.youtube.com/watch?v=SdeCnEe5P7g&list=RDSdeCnEe5P7g&start_radio=1"></video>
+    </section>
+
+    <div class="container" >
+      <img id="img1" src="Screenshot 2026-04-01 205713.png" width="300px" />
+      <img id="img2" src="Screenshot 2026-04-01 205713.png" width="300px" />
+      <img id="img3" src="Screenshot 2026-04-01 205713.png" width="300px" />
+      <img id="img4" src="Screenshot 2026-04-01 205713.png" width="300px" />
+    </div>
+  </main>
+
+  <footer>
+    Bibek Pvt. Ltd.
+  </footer>
+
+
+
 </body>
+
 </html>
